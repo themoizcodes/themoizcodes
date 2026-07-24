@@ -11,7 +11,7 @@
 
 - 🔭 I'm currently **transitioning from Full-Stack Web Development into DevOps Engineering**
 - 🐳 Recently learning **Docker, CI/CD pipelines, Linux, and cloud fundamentals**
-- 💻 Background in **HTML, CSS, JavaScript, Python (Flask/FastAPI)**
+- 💻 Background in **HTML, CSS, JavaScript, MYSQL PHP LARAVEL**
 - 📚 Currently a student, working on real-world DevOps + automation projects
 - 🌱 Documenting my journey publicly — learning in public, building in public
 - ⚡ Fun fact: I believe automation is just laziness done professionally
